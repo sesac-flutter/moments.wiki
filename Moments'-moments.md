@@ -18,4 +18,4 @@
 
 ### 5️⃣ 기타
 - 그라운드 룰
-- 깃헙 룰
+- [깃헙 룰](https://github.com/sesac-flutter/moments/wiki/%EA%B9%83%ED%97%99-%EB%A3%B0#git-flow)
